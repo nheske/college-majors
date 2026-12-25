@@ -48,3 +48,11 @@ To host it on GitHub Pages, go to Settings → Pages and serve from the root of 
 - New UO majors with no 2024–25 graduates yet (Cybersecurity, Materials Science & Technology, Child Behavioral Health, Popular Music) are drawn as dashed rings.
 - Minors aren't included, because neither data source counts them.
 - Each HTML chart reads its own embedded copy of the data from `RAW` (or `UNIS` in `all.html`), synced with the matching CSV in `data/`. If you edit one, update the others to match.
+
+## Related tools & resources
+
+| Resource | Focus |
+|---|---|
+| [Open School Ranking](https://www.openschoolranking.com/) | U.S. college rankings & ROI, distressed colleges index, hidden gems, and international high school rankings |
+| [NY Fed — Labor Market for Recent College Graduates](https://www.newyorkfed.org/research/college-labor-market) | National earnings, unemployment, and underemployment by bachelor's major |
+| [NCES College Navigator](https://nces.ed.gov/collegenavigator/) | Official IPEDS completions, admissions, and institutional data by university |
